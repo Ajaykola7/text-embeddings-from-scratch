@@ -1,0 +1,241 @@
+{
+ "stories": 10000,
+ "words": 64,
+ "chance_first": 0.0001,
+ "methods": {
+  "BM25": {
+   "first": 0.456,
+   "in_first_ten": 0.704,
+   "mean_reciprocal_rank": 0.5413581868124666,
+   "median_place": 2.0
+  },
+  "TF-IDF cosine": {
+   "first": 0.4583,
+   "in_first_ten": 0.7727,
+   "mean_reciprocal_rank": 0.5635691779268496,
+   "median_place": 2.0
+  },
+  "BM25 fused with the embedding": {
+   "first": 0.6536,
+   "in_first_ten": 0.8767,
+   "mean_reciprocal_rank": 0.7306216977327042,
+   "median_place": 1.0
+  },
+  "BM25, words scrambled": {
+   "first": 0.456,
+   "in_first_ten": 0.704,
+   "mean_reciprocal_rank": 0.5413581868124666,
+   "median_place": 2.0
+  }
+ },
+ "runs": {
+  "main": {
+   "temperature": 0.030970682267316127,
+   "first": 0.6886,
+   "in_first_ten": 0.8879,
+   "mean_reciprocal_rank": 0.7609149169386603,
+   "median_place": 1.0,
+   "by_size": {
+    "8": {
+     "first": 0.0228,
+     "in_first_ten": 0.1056,
+     "mean_reciprocal_rank": 0.05285687759498645,
+     "median_place": 268.0
+    },
+    "16": {
+     "first": 0.1357,
+     "in_first_ten": 0.3424,
+     "mean_reciprocal_rank": 0.20530179634845444,
+     "median_place": 40.0
+    },
+    "32": {
+     "first": 0.3661,
+     "in_first_ten": 0.6094,
+     "mean_reciprocal_rank": 0.4498701515394958,
+     "median_place": 4.0
+    },
+    "64": {
+     "first": 0.5573,
+     "in_first_ten": 0.7883,
+     "mean_reciprocal_rank": 0.6399821293314755,
+     "median_place": 1.0
+    },
+    "128": {
+     "first": 0.6533,
+     "in_first_ten": 0.8666,
+     "mean_reciprocal_rank": 0.7294343731948002,
+     "median_place": 1.0
+    },
+    "192": {
+     "first": 0.6886,
+     "in_first_ten": 0.8879,
+     "mean_reciprocal_rank": 0.7609149169386603,
+     "median_place": 1.0
+    }
+   },
+   "words_scrambled": {
+    "first": 0.685,
+    "in_first_ten": 0.8845,
+    "mean_reciprocal_rank": 0.757970954571189,
+    "median_place": 1.0
+   },
+   "mean_similarity_of_unrelated_passages": 0.01884870044887066
+  },
+  "small-batch": {
+   "temperature": 0.0404873606733396,
+   "first": 0.5311,
+   "in_first_ten": 0.7874,
+   "mean_reciprocal_rank": 0.6212223326472899,
+   "median_place": 1.0,
+   "by_size": {
+    "8": {
+     "first": 0.0206,
+     "in_first_ten": 0.1077,
+     "mean_reciprocal_rank": 0.05164187947044577,
+     "median_place": 247.0
+    },
+    "16": {
+     "first": 0.127,
+     "in_first_ten": 0.3336,
+     "mean_reciprocal_rank": 0.19653248469642856,
+     "median_place": 41.0
+    },
+    "32": {
+     "first": 0.2958,
+     "in_first_ten": 0.5571,
+     "mean_reciprocal_rank": 0.3861884314396175,
+     "median_place": 6.0
+    },
+    "64": {
+     "first": 0.4356,
+     "in_first_ten": 0.6982,
+     "mean_reciprocal_rank": 0.526189613533834,
+     "median_place": 2.0
+    },
+    "128": {
+     "first": 0.507,
+     "in_first_ten": 0.7695,
+     "mean_reciprocal_rank": 0.5981475586573625,
+     "median_place": 1.0
+    },
+    "192": {
+     "first": 0.5311,
+     "in_first_ten": 0.7874,
+     "mean_reciprocal_rank": 0.6212223326472899,
+     "median_place": 1.0
+    }
+   },
+   "words_scrambled": {
+    "first": 0.5308,
+    "in_first_ten": 0.7878,
+    "mean_reciprocal_rank": 0.6205255207079982,
+    "median_place": 1.0
+   },
+   "mean_similarity_of_unrelated_passages": 0.0781957358121872
+  },
+  "nested": {
+   "temperature": 0.03308030078208971,
+   "first": 0.6791,
+   "in_first_ten": 0.8826,
+   "mean_reciprocal_rank": 0.752867613257944,
+   "median_place": 1.0,
+   "by_size": {
+    "8": {
+     "first": 0.0617,
+     "in_first_ten": 0.2254,
+     "mean_reciprocal_rank": 0.11706456918645142,
+     "median_place": 80.0
+    },
+    "16": {
+     "first": 0.314,
+     "in_first_ten": 0.5917,
+     "mean_reciprocal_rank": 0.40753759209833695,
+     "median_place": 5.0
+    },
+    "32": {
+     "first": 0.5688,
+     "in_first_ten": 0.8144,
+     "mean_reciprocal_rank": 0.656348730275376,
+     "median_place": 1.0
+    },
+    "64": {
+     "first": 0.6447,
+     "in_first_ten": 0.8655,
+     "mean_reciprocal_rank": 0.7240014191691047,
+     "median_place": 1.0
+    },
+    "128": {
+     "first": 0.6733,
+     "in_first_ten": 0.8794,
+     "mean_reciprocal_rank": 0.7477069868912537,
+     "median_place": 1.0
+    },
+    "192": {
+     "first": 0.6791,
+     "in_first_ten": 0.8826,
+     "mean_reciprocal_rank": 0.752867613257944,
+     "median_place": 1.0
+    }
+   },
+   "words_scrambled": {
+    "first": 0.6756,
+    "in_first_ten": 0.8822,
+    "mean_reciprocal_rank": 0.7494893985790542,
+    "median_place": 1.0
+   },
+   "mean_similarity_of_unrelated_passages": 0.02627856284379959
+  },
+  "tenth": {
+   "temperature": 0.03533990582100599,
+   "first": 0.5441,
+   "in_first_ten": 0.7773,
+   "mean_reciprocal_rank": 0.6258400517018639,
+   "median_place": 1.0,
+   "by_size": {
+    "8": {
+     "first": 0.013,
+     "in_first_ten": 0.0704,
+     "mean_reciprocal_rank": 0.0344820553296669,
+     "median_place": 458.0
+    },
+    "16": {
+     "first": 0.0937,
+     "in_first_ten": 0.2477,
+     "mean_reciprocal_rank": 0.1470103880677405,
+     "median_place": 103.0
+    },
+    "32": {
+     "first": 0.2648,
+     "in_first_ten": 0.4808,
+     "mean_reciprocal_rank": 0.3379148718750467,
+     "median_place": 13.0
+    },
+    "64": {
+     "first": 0.4163,
+     "in_first_ten": 0.65,
+     "mean_reciprocal_rank": 0.4984828639208856,
+     "median_place": 3.0
+    },
+    "128": {
+     "first": 0.5112,
+     "in_first_ten": 0.7468,
+     "mean_reciprocal_rank": 0.5933880052321654,
+     "median_place": 1.0
+    },
+    "192": {
+     "first": 0.5441,
+     "in_first_ten": 0.7773,
+     "mean_reciprocal_rank": 0.6258400517018639,
+     "median_place": 1.0
+    }
+   },
+   "words_scrambled": {
+    "first": 0.5414,
+    "in_first_ten": 0.7763,
+    "mean_reciprocal_rank": 0.6232398436662178,
+    "median_place": 1.0
+   },
+   "mean_similarity_of_unrelated_passages": 0.001502773491665721
+  }
+ }
+}
